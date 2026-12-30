@@ -1,0 +1,7 @@
+Python
+Pytorch
+gymnasium
+sb3-contrib
+matplotlib
+pillow
+stable_baslines3
